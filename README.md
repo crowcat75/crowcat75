@@ -1,4 +1,3 @@
-[![My Skills](https://skillicons.dev/icons?i=ableton,haskell,neovim,linux)](https://skillicons.dev)
 # Hello, I'm Crowcat
 
 I'm a business operations professional with experience
@@ -26,4 +25,4 @@ with developers, and improving practical tools.
 
 I'm currently exploring projects where I can make
 my first contributions.
-
+[![My Skills](https://skillicons.dev/icons?i=ableton,haskell,neovim,linux)](https://skillicons.dev)

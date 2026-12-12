@@ -1,4 +1,4 @@
-
+[![My Skills](https://skillicons.dev/icons?i=ableton,haskell,neovim,linux)](https://skillicons.dev)
 # Hello, I'm Crowcat
 
 I'm a business operations professional with experience
@@ -27,4 +27,3 @@ with developers, and improving practical tools.
 I'm currently exploring projects where I can make
 my first contributions.
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=crowcat75)](https://github.com/ashutosh00710/github-readme-activity-graph)

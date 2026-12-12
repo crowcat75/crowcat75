@@ -1,5 +1,5 @@
-# Hello, I'm Crowcat
 [![My Skills](https://skillicons.dev/icons?i=ableton,haskell,neovim,linux)](https://skillicons.dev)
+
 I'm a business operations professional with experience
 in accounting support, customer operations, and
 administrative workflows.

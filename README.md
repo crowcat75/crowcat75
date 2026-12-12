@@ -1,4 +1,4 @@
-[![My Skills](https://skillicons.dev/icons?i=ableton,haskell,neovim,linux)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ableton,haskell,neovim,nix)](https://skillicons.dev)
 
 ## Who I am 
 Japanese Beatmaker | NixOS Enthusiast | Chess Enthusiast Who sacrifices his own King for random reasons  

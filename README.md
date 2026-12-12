@@ -1,28 +1,15 @@
 [![My Skills](https://skillicons.dev/icons?i=ableton,haskell,neovim,linux)](https://skillicons.dev)
 
-I'm a business operations professional with experience
-in accounting support, customer operations, and
-administrative workflows.
-
-I'm currently exploring Corporate IT, IT operations,
-automation, and open-source development.
+## Who I am 
+Japanese Beatmaker | NixOS Enthusiast | Chess Enthusiast Who sac King for random reasons  
 
 ## Areas of Interest
-
-- Corporate IT and system administration
-- IT operations and workflow automation
-- Open-source software and collaborative development
-- Technical documentation and knowledge sharing
-- NixOS
+NixOS, open-source software, cybersecurity, and AI-driven development.
 
 ## What I'm Working Toward
-
 I'm learning more about IT systems and looking forward
 to contributing to open-source projects, collaborating
 with developers, and improving practical tools.
 
-## Open Source Contributions
-
-I'm currently exploring projects where I can make
-my first contributions.
+[![GitHub Streak](https://streak-stats.demolab.com/?user=crowcat75)](https://git.io/streak-stats)
 

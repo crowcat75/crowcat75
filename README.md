@@ -11,4 +11,5 @@ NixOS, open-source software, cybersecurity, and AI-driven development.
 
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=crowcat75)](https://git.io/streak-stats)
-
+![crowcat75's GitHub Stats](https://readme-stats-github.pages.dev/api?username=crowcat75&theme=light)
+![Top Languages](https://readme-stats-github.pages.dev/api/top-langs?username=crowcat75&theme=light)

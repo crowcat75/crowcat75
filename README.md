@@ -7,7 +7,8 @@
 NixOS, open-source software, cybersecurity, and AI-driven development.
 
 ## What I'm Working Toward
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/d22c3bb7-9daf-4851-addc-6f0c655b642d" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/a9ded75b-6d5d-4a16-a4e1-0e87c7d7904e" />
+
 
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=crowcat75)](https://git.io/streak-stats)

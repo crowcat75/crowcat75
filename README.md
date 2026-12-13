@@ -7,9 +7,8 @@
 NixOS, open-source software, cybersecurity, and AI-driven development.
 
 ## What I'm Working Toward
-I'm learning more about IT systems and looking forward
-to contributing to open-source projects, collaborating
-with developers, and improving practical tools.
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/d22c3bb7-9daf-4851-addc-6f0c655b642d" />
+
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=crowcat75)](https://git.io/streak-stats)
 

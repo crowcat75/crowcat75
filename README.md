@@ -7,7 +7,8 @@
 NixOS, open-source software, cybersecurity, and AI-driven development.
 
 ## What I'm Working Toward
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/a9ded75b-6d5d-4a16-a4e1-0e87c7d7904e" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e5b9d826-0e71-4f0a-9042-3920be892fe3" />
+
 
 
 
